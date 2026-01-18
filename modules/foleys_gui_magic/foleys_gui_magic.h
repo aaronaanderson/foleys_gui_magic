@@ -140,3 +140,4 @@
 #include "General/foleys_MagicGUIBuilder.h"
 #include "General/foleys_MagicPluginEditor.h"
 #include "General/foleys_MagicProcessor.h"
+#include "General/foleys_Magic.h"
