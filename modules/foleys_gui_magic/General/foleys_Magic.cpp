@@ -76,7 +76,9 @@ juce::AudioProcessorEditor* Magic::createEditor( const juce::ValueTree& guiTree)
 
     auto builder = std::make_unique<MagicGUIBuilder>(magicState);
     initialiseBuilder (*builder);
-    if (buildFactory!= nullptr ) buildFactory(*builder);
+    if (buildFactory!= nullptr ) {
+        buildFactory(*builder);
+    }
 
     if (guiTree.isValid())
     {
