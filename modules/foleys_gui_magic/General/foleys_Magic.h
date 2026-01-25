@@ -96,7 +96,7 @@ public:
     void setStateInformation (const void* data, int sizeInBytes, juce::AudioProcessorEditor* editor);
 
 
-
+    MagicProcessorState& getMagicState() { return magicState; };
 protected:
     MagicProcessorState magicState;
 
